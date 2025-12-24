@@ -1,0 +1,34 @@
+{
+  "name": "zen-time",
+  "version": "1.0.0",
+  "description": "ZenTime menu bar screenshot scheduler for macOS.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build-mac": "electron-builder --mac dmg"
+  },
+  "keywords": [
+    "electron",
+    "screenshot",
+    "macos",
+    "menu bar"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^38.2.2",
+    "electron-builder": "^26.0.12",
+    "fs-extra": "^11.3.2",
+    "luxon": "^3.7.2",
+    "node-schedule": "^2.1.1"
+  },
+  "build": {
+    "appId": "com.yourcompany.zentime",
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [
+        "dmg"
+      ]
+    }
+  }
+}
